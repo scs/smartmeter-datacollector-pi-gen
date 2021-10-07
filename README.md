@@ -9,6 +9,21 @@ Raspberry Pi OS 64 bit images are based primarily on Debian.
 **Note**: 32 bit images should be built from the `master` branch.
 64 bit images should be built from the `arm64` branch.
 
+## Smartmeter Data Collector Demo Image
+
+Using this branch of the repository an Raspberry Pi image up to stage 2 (headless system) including the Smart Meter Data Collector demonstration is built.
+
+The following additions are installed:
+
+* Smart Meter Data Collector
+* Smart Meter Data Collector Configurator
+* Mosquitto: MQTT broker
+* InfluxDB: time series database
+* Telegraf: utility to subscribe to MQTT and forward data to InfluxDB
+* Grafana: visualization of the data
+
+More about the demo can be found in the [Wiki documentation](https://github.com/scs/smartmeter-datacollector/wiki/Demo-(Raspberry-Pi-Image)).
+
 ## Dependencies
 
 pi-gen runs on Debian-based operating systems released after 2017, and we
