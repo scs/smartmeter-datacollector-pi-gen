@@ -5,4 +5,5 @@ SKIP
 SKIP_IMAGES
 .pc
 *-pc
-.vscode/
+apt-cacher-ng/
+.vscode
